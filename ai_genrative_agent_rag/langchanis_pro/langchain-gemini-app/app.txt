@@ -1,0 +1,30 @@
+One-line difference
+
+👉
+from_template = simple single text prompt
+from_messages = structured chat (roles + memory)
+
+⚡ One-line understanding
+👉
+“invoke() runs the chain by passing structured inputs that match the prompt variables.”
+“The chain.invoke() method executes the LangChain pipeline.
+ I pass inputs as a dictionary because the prompt template expects named variables like 
+ input and chat_history. This allows dynamic injection of user input and conversation history into 
+ the model.”
+
+=-==---==== terms and how to say in interview explanetions
+
+🎯 Interview Summary (say this confidently)
+
+“I built a simple AI application using LangChain and Gemini API.
+I used a prompt template for dynamic input, connected it to the Gemini model, and processed the output using an output parser.
+I structured the workflow using LangChain’s pipeline (Runnable) system, which makes the application modular and scalable.”
+
+📄 Resume Line (use this)
+
+Project: AI Text Explainer using LangChain & Gemini API
+
+Built a dynamic AI application using LangChain pipeline architecture
+Integrated Google Gemini LLM via API for real-time responses
+Implemented prompt templating and output parsing for structured responses
+Used environment variables for secure API key management

@@ -1,0 +1,57 @@
+One-line difference
+
+👉
+from_template = simple single text prompt
+from_messages = structured chat (roles + memory)
+
+
+❓ Why use HumanMessage?
+
+Because LLMs don’t just need text — they need roles.
+
+There are 3 main message types:
+HumanMessage → user input
+AIMessage → model response
+SystemMessage → instructions
+Without message types ❌
+["Hi", "What is AI?"]
+
+👉 Model gets confused
+
+With message types ✅
+[HumanMessage("Hi"), AIMessage("Hello"), HumanMessage("What is AI?")]
+
+👉 Model understands conversation roles
+
+Interview line:
+
+“I used structured message objects like HumanMessage to clearly define user inputs, enabling the model to understand conversational context.”
+
+
+
+
+🎯 Interview answer (simple & strong)
+Why THESE 3 are commonly used
+
+Because they solve 3 key problems:
+
+Problem	Solution
+How should AI behave?	system
+How to remember past?	chat_history
+What is user asking now?	input
+
+👉 That’s why this pattern is so common.
+
+🔥 Real-world example
+
+If you run:
+
+chain.invoke({
+    "role": "technical",
+    "input": "Explain AI",
+    "language": "Hindi",
+    "chat_history": []
+})
+“These three components represent the core structure of a chatbot: the system message defines behavior,
+ MessagesPlaceholder injects conversation history for context, 
+ and the human message captures the current user input dynamically.”

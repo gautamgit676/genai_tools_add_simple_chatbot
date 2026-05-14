@@ -1,0 +1,46 @@
+Problem?
+
+Memory disappears when server restarts.
+
+REAL PRODUCTION MEMORY
+
+Later replace with:
+
+Redis
+PostgreSQL
+MongoDB
+
+Then memory becomes permanent.
+
+WHY THIS PROJECT IS GOOD
+
+You are learning:
+
+Concept	Important?
+FastAPI	YES
+AI Agent	YES
+Tool Calling	YES
+Memory	YES
+Session Management	YES
+Runnable Architecture	YES
+API Design	YES
+
+This is REAL GenAI engineering direction.
+
+NEXT BEST UPGRADES
+
+After this learn:
+
+Real weather API
+LangGraph
+RAG
+Vector DB
+Redis memory
+Streaming responses
+FastAPI async deeply
+
+These will move you toward:
+
+mid-level GenAI engineer
+AI backend engineer
+AI platform engineer.

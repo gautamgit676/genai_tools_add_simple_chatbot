@@ -1,0 +1,4 @@
+Built a production-style AI chatbot backend using FastAPI, LangChain, Gemini API,
+ and Redis persistent memory. 
+Implemented session-based conversational memory using RunnableWithMessageHistory 
+and RedisChatMessageHistory for scalable multi-user chat support.

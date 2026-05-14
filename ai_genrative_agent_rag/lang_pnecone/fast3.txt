@@ -1,0 +1,21 @@
+Good question.
+
+Your actual flow is this:
+
+PDF
+ ↓
+Text Splitter
+ ↓
+Embeddings Model
+ ↓
+Vector DB (FAISS)
+ ↓
+Retriever
+ ↓
+Relevant Chunks
+ ↓
+Prompt
+ ↓
+LLM
+ ↓
+Final Response

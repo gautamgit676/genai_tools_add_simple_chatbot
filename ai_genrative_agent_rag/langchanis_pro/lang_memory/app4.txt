@@ -1,0 +1,12 @@
+Let’s build your PDF + RAG (Retrieval-Augmented Generation) step by step.
+
+🧠 First: What you’re building
+
+👉 A chatbot that:
+
+Reads PDF
+Converts text → embeddings
+Stores in vector DB (Pinecone or FAISS)
+Retrieves relevant chunks
+Answers using LLM
+
